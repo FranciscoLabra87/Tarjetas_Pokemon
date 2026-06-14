@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokemon Cards</title>
+    <link rel="preconnect" href="https://pokeapi.co" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- Los archivos JS se cargan en orden: API, interfaz y logica principal. -->
+    <script defer src="js/api.js"></script>
+    <script defer src="js/ui.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <!-- Header principal con logo y menu de navegacion. -->
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Pokemon Cards">
+        <img src="img/logo-pokedex.svg" alt="" class="brand__logo" />
+        <span>Pokemon Cards</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#pilares">Pilares</a>
+        <a href="#pokemon">Pokemon</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Slider de presentacion: los botones y puntos se manejan desde JavaScript. -->
+      <section class="hero" id="inicio" aria-label="Galeria principal">
+        <div class="slider" data-slider>
+          <button class="slider__button slider__button--prev" type="button" data-prev aria-label="Slide anterior"></button>
+
+          <div class="slider__track">
+            <article class="slide is-active" data-slide>
+              <img src="img/slide-lab.svg" alt="" class="slide__image" />
+              <div class="slide__content">
+                <p class="eyebrow">PokeAPI</p>
+                <h1>Primeros 20 Pokemon</h1>
+                <p>Cards con nombre e imagen oficial cargadas desde JavaScript.</p>
+              </div>
+            </article>
+
+            <article class="slide" data-slide>
+              <img src="img/slide-forest.svg" alt="" class="slide__image" />
+              <div class="slide__content">
+                <p class="eyebrow">Async / Await</p>
+                <h2>Datos listos para el front</h2>
+                <p>La solicitud llega al endpoint y cada card se arma dinamicamente.</p>
+              </div>
+            </article>
+
+            <article class="slide" data-slide>
+              <img src="img/slide-arena.svg" alt="" class="slide__image" />
+              <div class="slide__content">
+                <p class="eyebrow">Try / Catch</p>
+                <h2>Manejo de errores</h2>
+                <p>Si la API no responde, el sitio muestra una alerta con reintento.</p>
+              </div>
+            </article>
+          </div>
+
+          <button class="slider__button slider__button--next" type="button" data-next aria-label="Slide siguiente"></button>
+
+          <div class="slider__dots" aria-label="Selector de slides">
+            <button class="slider__dot is-active" type="button" data-dot="0" aria-label="Ir al slide 1"></button>
+            <button class="slider__dot" type="button" data-dot="1" aria-label="Ir al slide 2"></button>
+            <button class="slider__dot" type="button" data-dot="2" aria-label="Ir al slide 3"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seccion que resume los pilares tecnicos solicitados en la tarea. -->
+      <section class="section section--intro" id="pilares">
+        <div class="section__heading">
+          <h2>Pilares</h2>
+        </div>
+
+        <div class="pillars" aria-label="Pilares del proyecto">
+          <article class="pillar">
+            <span class="pillar__number">01</span>
+            <h3>PokeAPI</h3>
+            <p>La pagina obtiene informacion desde la API oficial de Pokemon.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar__number">02</span>
+            <h3>Cards</h3>
+            <p>Cada Pokemon se muestra en una card con nombre, numero, tipo e imagen.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar__number">03</span>
+            <h3>Actualizar</h3>
+            <p>El boton permite cargar una nueva lista de veinte Pokemon.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Aqui JavaScript inserta las cards de los primeros 20 Pokemon. -->
+      <section class="section" id="pokemon">
+        <div class="section__heading section__heading--row">
+          <div>
+            <p class="eyebrow">Cards</p>
+            <h2>Pokedex inicial</h2>
+          </div>
+          <!-- Profe, no se si era parte de la tarea, pero el boton Actualizar actualiza la lista de Pokemon. -->
+          <button class="refresh-button" type="button" data-refresh>Actualizar</button>
+        </div>
+
+        <div class="status" data-status role="status" aria-live="polite"></div>
+        <div class="pokemon-grid" data-pokemon-list aria-label="Listado de Pokemon"></div>
+      </section>
+    </main>
+
+    <!-- Footer con credito del proyecto y enlace a la API utilizada. -->
+    <footer class="site-footer">
+      <p>Pokemon Cards - Proyecto web con consumo de API en JavaScript.</p>
+      <a href="https://pokeapi.co/" target="_blank" rel="noreferrer">PokeAPI</a>
+    </footer>
+  </body>
+</html>

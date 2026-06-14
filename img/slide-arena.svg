@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title">
+  <title id="title">Arena Pokemon</title>
+  <rect width="600" height="600" rx="48" fill="#fff0c2"/>
+  <ellipse cx="300" cy="396" rx="226" ry="86" fill="#f7c948"/>
+  <ellipse cx="300" cy="396" rx="150" ry="52" fill="#ffffff" stroke="#18212f" stroke-width="10"/>
+  <path d="M154 396h292" stroke="#18212f" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="300" cy="396" r="31" fill="#ffffff" stroke="#18212f" stroke-width="10"/>
+  <rect x="110" y="146" width="380" height="118" rx="26" fill="#ffffff" stroke="#18212f" stroke-width="10"/>
+  <rect x="145" y="184" width="94" height="18" rx="9" fill="#e53e3e"/>
+  <rect x="253" y="184" width="70" height="18" rx="9" fill="#2563eb"/>
+  <rect x="337" y="184" width="118" height="18" rx="9" fill="#20a67a"/>
+  <rect x="145" y="222" width="310" height="18" rx="9" fill="#f7c948"/>
+  <path d="M168 296l-52 82M432 296l52 82" stroke="#18212f" stroke-width="10" stroke-linecap="round"/>
+</svg>

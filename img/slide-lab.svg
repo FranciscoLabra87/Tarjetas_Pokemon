@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title">
+  <title id="title">Laboratorio Pokemon</title>
+  <rect width="600" height="600" rx="48" fill="#dbeafe"/>
+  <rect x="96" y="132" width="408" height="294" rx="28" fill="#ffffff" stroke="#18212f" stroke-width="10"/>
+  <rect x="126" y="164" width="348" height="178" rx="18" fill="#eaf3ff"/>
+  <path d="M174 382h252" stroke="#18212f" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="230" cy="254" r="58" fill="#e53e3e"/>
+  <circle cx="230" cy="254" r="24" fill="#ffffff" stroke="#18212f" stroke-width="8"/>
+  <path d="M172 254h116" stroke="#18212f" stroke-width="8" stroke-linecap="round"/>
+  <rect x="326" y="208" width="98" height="20" rx="10" fill="#2563eb"/>
+  <rect x="326" y="250" width="126" height="20" rx="10" fill="#20a67a"/>
+  <rect x="326" y="292" width="74" height="20" rx="10" fill="#f7c948"/>
+  <rect x="196" y="426" width="208" height="44" rx="22" fill="#18212f"/>
+</svg>

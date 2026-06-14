@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Logo Pokedex</title>
+  <circle cx="64" cy="64" r="58" fill="#ffffff" stroke="#18212f" stroke-width="8"/>
+  <path d="M9 64h110" stroke="#18212f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M64 6a58 58 0 0 1 58 58H6A58 58 0 0 1 64 6Z" fill="#e53e3e"/>
+  <circle cx="64" cy="64" r="22" fill="#ffffff" stroke="#18212f" stroke-width="8"/>
+  <circle cx="64" cy="64" r="10" fill="#f7c948"/>
+</svg>

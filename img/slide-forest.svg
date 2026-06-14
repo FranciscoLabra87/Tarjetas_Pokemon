@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title">
+  <title id="title">Bosque Pokemon</title>
+  <rect width="600" height="600" rx="48" fill="#dff7e8"/>
+  <circle cx="170" cy="228" r="92" fill="#20a67a"/>
+  <circle cx="292" cy="188" r="116" fill="#68c28f"/>
+  <circle cx="430" cy="248" r="98" fill="#138c69"/>
+  <rect x="145" y="286" width="50" height="150" rx="18" fill="#8b5e34"/>
+  <rect x="268" y="286" width="56" height="172" rx="18" fill="#8b5e34"/>
+  <rect x="407" y="306" width="50" height="130" rx="18" fill="#8b5e34"/>
+  <ellipse cx="300" cy="442" rx="226" ry="50" fill="#b8e9c9"/>
+  <circle cx="300" cy="372" r="76" fill="#f7c948" stroke="#18212f" stroke-width="10"/>
+  <path d="M224 372h152" stroke="#18212f" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="300" cy="372" r="28" fill="#ffffff" stroke="#18212f" stroke-width="10"/>
+</svg>
